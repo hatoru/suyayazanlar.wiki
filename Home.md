@@ -1,1 +1,1 @@
-Welcome to the suyayazanlar wiki!
+[Issue tasnifi](https://github.com/hatoru/suyayazanlar/wiki/Issue-tasnifi)
